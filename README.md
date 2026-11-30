@@ -433,7 +433,8 @@ The main database tables include:
 
 The database relationships are managed using Laravel Eloquent ORM, migrations, and foreign keys.
 
-### Entity Relationship Diagram (ERD)
+### Entity Relationship Diagram (ERD)<img width="2599" height="2168" alt="Untitled" src="https://github.com/user-attachments/assets/c14a1007-1db3-4a26-82f4-c4f56e5437de" />
+
 
 The ERD illustrates the relationships between the main tables in the CargoTrace database.
 
