@@ -444,7 +444,7 @@ Add the final ERD image to the repository and update the image path below.
 
 ```
 
-## 10. Application Architecture
+**## 10. Application Architecture**
 
 CargoTrace follows the Laravel MVC architecture and separates application responsibilities into different components.
 
